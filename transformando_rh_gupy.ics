@@ -1,0 +1,10 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+SUMMARY:Transformando o RH por meio da IA
+DTSTART:20250919T120000Z
+DTEND:20250919T150000Z
+LOCATION:Gupy Hub - Torre João Salem, Av. Paulista, 1079 - 11º andar - Bela Vista, São Paulo - SP
+DESCRIPTION:Evento presencial e exclusivo da Gupy sobre IA no RH. Conteúdo, networking e cases reais.
+END:VEVENT
+END:VCALENDAR
